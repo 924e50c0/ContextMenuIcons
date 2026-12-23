@@ -1,5 +1,5 @@
 :root {
-    --cmiSIZE: 18px;
+    --cmiSIZE: 20px;
     --cmiGAPx: 2;
 
     --cmiINVITE: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTE0LjUgOGEzIDMgMCAxIDAtMi43LTQuM2MtLjIuNC4wNi44Ni40NCAxLjEyYTUgNSAwIDAgMSAyLjE0IDMuMDhjLjAxLjA2LjA2LjEuMTIuMW0yLjEyIDUuMTdjLS4yMi4yOS0uNjUuMzctLjkyLjE0LS4zNC0uMy0uNy0uNTctMS4wOS0uODItLjUyLS4zMy0uNy0xLjA1LS40Ny0xLjYzLjExLS4yNy4yLS41Ny4yNi0uODcuMTEtLjU0LjU1LTEgMS4xLS45MiAxLjYuMiAzLjA0LjkyIDQuMTUgMS45OC4zLjI3LS4yNS45NS0uNjUuOTVhMyAzIDAgMCAwLTIuMzggMS4xN20tMS40MyAyLjQ0Yy4xMy4xNi4wMi4zOS0uMTkuMzlhMyAzIDAgMCAwLTEuNTIgNS41OWMuMi4xMi4yNi40MS4wMi40MWgtOGEuNS41IDAgMCAxLS41LS41di0yLjFjMC0uMjUtLjMxLS4zMy0uNDItLjEtLjMyLjY3LS42NyAxLjU4LS44OCAyLjU0YS4yLjIgMCAwIDEtLjIuMTZBMS41IDEuNSAwIDAgMSAyIDIwLjVhNy41IDcuNSAwIDAgMSAxMy4xOS00Ljg5TTkuNSAxMmEzIDMgMCAxIDAgMC02IDMgMyAwIDAgMCAwIDZtNiAxMCIvPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTE5IDE0YTEgMSAwIDAgMSAxIDF2M2gzYTEgMSAwIDAgMSAwIDJoLTN2M2ExIDEgMCAwIDEtMiAwdi0zaC0zYTEgMSAwIDEgMSAwLTJoM3YtM2ExIDEgMCAwIDEgMS0xIi8+PC9zdmc+");
@@ -16,6 +16,9 @@
     --cmiFORWARD: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNMTQuMzg3NyAzLjAwMDYgMjAuOTYgOC44NDEzYzEuMjI3OCAxLjA5MTkgMS44NDMgMS42Mzg1IDIuMDY4OCAyLjI4NGEyLjY0IDIuNjQgMCAwIDEgMCAxLjc0OTRjLS4yMjU4LjY0NDMtLjg0MSAxLjE5MDgtMi4wNjg4IDIuMjgyN2wtNi41NzIyIDUuODQyYy0uNTU3MS40OTUxLS44MzcuNzQzNC0xLjA3MzMuNzUyNmEuNjYuNjYgMCAwIDEtLjUzNDctLjI0MDNjLS4xNTA1LS4xODM1LS4xNTA1LS41NTU4LS4xNTA1LTEuMzAxN3YtMy42ODM1Yy0zLjIwNTYgMC02LjU5MDcgMS4wMjk4LTkuMDYzNSAyLjg1Ny0xLjI4NzMuOTUwNi0xLjkzMDIgMS40MjU4LTIuMTc1OCAxLjQwODdhLjU5NC41OTQgMCAwIDEtLjUxNDktLjMxNjljLS4xMjY3LS4yMTEyLS4wMTMyLS44Njg3LjIxMTMtMi4xODIzQzIuNTQzOCA5Ljc1NjMgOC40MTg5IDcuNDcyMiAxMi42MjkyIDcuNDcyMlYzLjc4ODhjMC0uNzQ2IDAtMS4xMTgzLjE1MDUtMS4zMDE4YS42Ni42NiAwIDAgMSAuNTM0Ny0uMjM5Yy4yMzc2LjAwOC41MTQ5LjI1NjIgMS4wNzMzLjc1MjYiLz48L3N2Zz4=");
     /* forward old alt url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0ibTEyLjMzMiA1LjE4M2w0Ljk3NyA0LjQyNWMuOTMuODI3IDEuMzk2IDEuMjQgMS41NjggMS43M2EyIDIgMCAwIDEgMCAxLjMyNGMtLjE3Mi40ODktLjYzNy45MDItMS41NjggMS43M2wtNC45NzggNC40MjRjLS40MjIuMzc2LS42MzMuNTYzLS44MTIuNTdhLjUuNSAwIDAgMS0uNDA1LS4xODJjLS4xMTQtLjEzOC0uMTE0LS40Mi0uMTE0LS45ODZ2LTIuNzljLTIuNDI4IDAtNC45OTMuNzgtNi44NjUgMi4xNjVjLS45NzUuNzItMS40NjMgMS4wOC0xLjY0OCAxLjA2N2EuNDUuNDUgMCAwIDEtLjM5LS4yNGMtLjA5Ni0uMTYtLjAxMS0uNjU4LjE1OS0xLjY1M0MzLjM2MSAxMC4zIDcuODExIDguNTcgMTEgOC41N1Y1Ljc4YzAtLjU2NSAwLS44NDcuMTE0LS45ODZhLjUuNSAwIDAgMSAuNDA1LS4xODFjLjE4LjAwNi4zOS4xOTQuODEzLjU3Ii8+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNC45OSAzLjk5YS43NS43NSAwIDAgMSAxLjA2LS4wNGw1LjIxNiA0Ljg0NGE0LjY0NyA0LjY0NyAwIDAgMS0uMTUgNi45NDRsLTUuMDkgNC4zMzNhLjc1Ljc1IDAgMSAxLS45NzMtMS4xNDJsNS4wOS00LjMzM2EzLjE0NyAzLjE0NyAwIDAgMCAuMTAyLTQuNzAzTDE1LjAyOSA1LjA1YS43NS43NSAwIDAgMS0uMDQtMS4wNiIgY2xpcC1ydWxlPSJldmVub2RkIiBvcGFjaXR5PSIuNSIvPjwvc3ZnPg==")*/
     --cmiPIN: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzcz0iYzFlOWM0N2MyM2YxMmNhMy1pY29uIiB2aWV3Qm94PSIwIDAgMjQgMjQiPgogIDxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTE5LjM4IDExLjM4YTMgMyAwIDAgMCA0LjI0IDBsLjAzLS4wM2EuNS41IDAgMCAwIDAtLjdMMTMuMzUuMzVhLjUuNSAwIDAgMC0uNyAwbC0uMDMuMDNhMyAzIDAgMCAwIDAgNC4yNEwxMyA1bC0yLjkyIDIuOTItMy42NS0uMzRhMiAyIDAgMCAwLTEuNi41OGwtLjYyLjYzYTEgMSAwIDAgMCAwIDEuNDJsOS41OCA5LjU4YTEgMSAwIDAgMCAxLjQyIDBsLjYzLS42M2EyIDIgMCAwIDAgLjU4LTEuNmwtLjM0LTMuNjRMMTkgMTF6TTkuMDcgMTcuMDdhLjUuNSAwIDAgMS0uMDguNzdsLTUuMTUgMy40M2EuNS41IDAgMCAxLS42My0uMDZsLS40Mi0uNDJhLjUuNSAwIDAgMS0uMDYtLjYzTDYuMTYgMTVhLjUuNSAwIDAgMSAuNzctLjA4bDIuMTQgMi4xNFoiLz4KPC9zdmc+Cg==");
+    --cmiBOOKMARK: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uX00zcWs0aiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNyA0SDdhMSAxIDAgMCAwLTEgMXYxMy43NGwzLjk5LTMuNjFhMyAzIDAgMCAxIDQuMDIgMGwzLjk5IDMuNlY1YTEgMSAwIDAgMC0xLTFNNyAyYTMgMyAwIDAgMC0zIDN2MTZhMSAxIDAgMCAwIDEuNjcuNzRsNS42Ni01LjEzYTEgMSAwIDAgMSAxLjM0IDBsNS42NiA1LjEzYTEgMSAwIDAgMCAxLjY3LS43NVY1YTMgMyAwIDAgMC0zLTN6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4=");
+    --cmiBOOKMARKFILL: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uX00zcWs0aiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNNCA1YTMgMyAwIDAgMSAzLTNoMTBhMyAzIDAgMCAxIDMgM3YxNmExIDEgMCAwIDEtMS42Ny43NGwtNS42Ni01LjEzYTEgMSAwIDAgMC0xLjM0IDBsLTUuNjYgNS4xM0ExIDEgMCAwIDEgNCAyMC45OXoiLz48L3N2Zz4=");
+    --cmiREMINDER: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uX00zcWs0aiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMiAyM2ExMSAxMSAwIDEgMCAwLTIyIDExIDExIDAgMCAwIDAgMjJtMS0xOGExIDEgMCAxIDAtMiAwdjdxMCAuNDIuMy43bDMgM2ExIDEgMCAwIDAgMS40LTEuNEwxMyAxMS41OHoiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==");
     --cmiCALL: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iIzAwMCIgZD0iTTIgNy40QTUuNCA1LjQgMCAwIDEgNy40IDJjLjM2IDAgLjcuMjIuODMuNTVsMS45MyA0LjY0YTEgMSAwIDAgMS0uNDMgMS4yNUw3IDEwYTguNTIgOC41MiAwIDAgMCA3IDdsMS4xMi0yLjI0YTEgMSAwIDAgMSAxLjE5LS41MWw1LjA2IDEuNTZjLjM4LjExLjYzLjQ2LjYzLjg1QzIyIDE5LjYgMTkuNiAyMiAxNi42NiAyMmgtLjM3QzguMzkgMjIgMiAxNS42IDIgNy43MXpNMTMgM2ExIDEgMCAwIDEgMS0xIDggOCAwIDAgMSA4IDggMSAxIDAgMSAxLTIgMCA2IDYgMCAwIDAtNi02IDEgMSAwIDAgMS0xLTEiLz4KICA8cGF0aCBmaWxsPSIjMDAwIiBkPSJNMTMgN2ExIDEgMCAwIDEgMS0xIDQgNCAwIDAgMSA0IDQgMSAxIDAgMSAxLTIgMCAyIDIgMCAwIDAtMi0yIDEgMSAwIDAgMS0xLTEiLz4KPC9zdmc+Cg==");
     --cmiREPORT: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzcz0iYzFlOWM0N2MyM2YxMmNhMy1pY29uIiB2aWV3Qm94PSIwIDAgMjQgMjQiPgogIDxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTMgMWExIDEgMCAwIDEgMSAxdi44Mmw4LjY3LTEuNDVBMiAyIDAgMCAxIDE1IDMuMzV2MS40N2w1LjY3LS45NUEyIDIgMCAwIDEgMjMgNS44NXY3LjNhMiAyIDAgMCAxLTEuNjcgMS45OGwtOSAxLjVhMiAyIDAgMCAxLTEuNzgtLjZjLS4yLS4yMS0uMDgtLjU0LjE4LS42OGE1LjAxIDUuMDEgMCAwIDAgMS45NC0xLjk0Yy4xOC0uMzItLjEtLjY2LS40Ni0uNkw0IDE0LjE4VjIxYTEgMSAwIDEgMS0yIDBWMmExIDEgMCAwIDEgMS0xIi8+Cjwvc3ZnPgo=");
     --cmiREACTION: url("data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iYzFlOWM0N2MyM2YxMmNhMy1pY29uIiBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0iaW1nIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJjdXJyZW50Q29sb3IiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDIzYTExIDExIDAgMSAwIDAtMjIgMTEgMTEgMCAwIDAgMCAyMlpNNi41IDEzYTEuNSAxLjUgMCAxIDAgMC0zIDEuNSAxLjUgMCAwIDAgMCAzWm0xMSAwYTEuNSAxLjUgMCAxIDAgMC0zIDEuNSAxLjUgMCAwIDAgMCAzWm0tOS44IDEuMTdhMSAxIDAgMCAxIDEuMzkuMjcgMy41IDMuNSAwIDAgMCA1LjgyIDAgMSAxIDAgMCAxIDEuNjYgMS4xMiA1LjUgNS41IDAgMCAxLTkuMTQgMCAxIDEgMCAwIDEgLjI3LTEuNFoiIGNsaXAtcnVsZT0iZXZlbm9kZCIgY2xhc3M9IiI+PC9wYXRoPjwvc3ZnPg==");
@@ -28,7 +31,7 @@
     --cmiFOLDER: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTkgM2ExIDEgMCAwIDEgLjYwOC4yMDZsLjEuMDg3TDEyLjQxNCA2SDE5YTMgMyAwIDAgMSAyLjk5NSAyLjgyNEwyMiA5djhhMyAzIDAgMCAxLTIuODI0IDIuOTk1TDE5IDIwSDVhMyAzIDAgMCAxLTIuOTk1LTIuODI0TDIgMTdWNmEzIDMgMCAwIDEgMi44MjQtMi45OTVMNSAzeiIvPjwvc3ZnPg==");
     --cmiFOLDERS: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTEyIDJhMSAxIDAgMCAxIC43MDcuMjkzTDE0LjQxNSA0SDE5YTMgMyAwIDAgMSAyLjk5NSAyLjgyNEwyMiA3djdhMyAzIDAgMCAxLTMgM2gtMXYxYTMgMyAwIDAgMS0zIDNINWEzIDMgMCAwIDEtMy0zVjlhMyAzIDAgMCAxIDMtM2gxVjVhMyAzIDAgMCAxIDMtM3pNNiA4SDVhMSAxIDAgMCAwLTEgMXY5YTEgMSAwIDAgMCAxIDFoMTBhMSAxIDAgMCAwIDEtMXYtMUg5YTMgMyAwIDAgMS0zLTN6Ii8+PC9zdmc+");
     --cmiADD: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzcz0iXzViYzdlZDlkNDA5N2Y2YjUtY2lyY2xlSWNvbiIgdmlld0JveD0iMCAwIDI0IDI0Ij4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgZmlsbD0idHJhbnNwYXJlbnQiLz4KICA8cGF0aCBmaWxsPSJjdXJyZW50Q29sb3IiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDIzYTExIDExIDAgMSAwIDAtMjIgMTEgMTEgMCAwIDAgMCAyMm0wLTE3YTEgMSAwIDAgMSAxIDF2NGg0YTEgMSAwIDEgMSAwIDJoLTR2NGExIDEgMCAxIDEtMiAwdi00SDdhMSAxIDAgMSAxIDAtMmg0VjdhMSAxIDAgMCAxIDEtMSIgY2xpcC1ydWxlPSJldmVub2RkIi8+Cjwvc3ZnPgo=");
-    --cmiFAVORITE: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMjJjNS41MjMgMCAxMC00LjQ3NyAxMC0xMFMxNy41MjMgMiAxMiAyUzIgNi40NzcgMiAxMnM0LjQ3NyAxMCAxMCAxMG00LTcuOTU0di0yLjQ5N2MwLTIuMTQ1IDAtMy4yMTctLjU4Ni0zLjg4M1MxMy44ODYgNyAxMiA3cy0yLjgyOCAwLTMuNDE0LjY2NlM4IDkuNDA0IDggMTEuNTV2Mi40OTdjMCAxLjU0OCAwIDIuMzIyLjMyNiAyLjY2YS45NS45NSAwIDAgMCAuNTYyLjI5Yy40MzguMDU2Ljk1LS40NTMgMS45NzUtMS40NzNjLjQ1My0uNDUuNjgtLjY3Ni45NDItLjczNWEuOS45IDAgMCAxIC4zOSAwYy4yNjIuMDU5LjQ4OS4yODQuOTQyLjczNWMxLjAyNCAxLjAyIDEuNTM3IDEuNTMgMS45NzYgMS40NzNhLjk1Ljk1IDAgMCAwIC41Ni0uMjljLjMyNy0uMzM4LjMyNy0xLjExMi4zMjctMi42NiIgY2xpcC1ydWxlPSJldmVub2RkIi8+PC9zdmc+");
+    --cmiFAVORITE: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uX00zcWs0aiI+PHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBkPSJNMTAuODEgMi44NmMuMzgtMS4xNSAyLTEuMTUgMi4zOCAwbDEuODkgNS44M2g2LjEyYzEuMiAwIDEuNzEgMS41NC43MyAyLjI1bC00Ljk1IDMuNiAxLjkgNS44MmExLjI1IDEuMjUgMCAwIDEtMS45MyAxLjRMMTIgMTguMTZsLTQuOTUgMy42Yy0uOTguNy0yLjMtLjI1LTEuOTItMS40bDEuODktNS44Mi00Ljk1LTMuNmExLjI1IDEuMjUgMCAwIDEgLjczLTIuMjVoNi4xMnoiLz48L3N2Zz4=");
     --cmiMESSAGE: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzcz0iY2FmMzcyZWZjNGQ0NzU2Mi1pY29uIiB2aWV3Qm94PSIwIDAgMjQgMjQiPgogIDxwYXRoIGZpbGw9ImN1cnJlbnRDb2xvciIgZD0iTTEyIDIyYTEwIDEwIDAgMSAwLTguNDUtNC42NGMuMTMuMTkuMTEuNDQtLjA0LjYxbC0yLjA2IDIuMzdBMSAxIDAgMCAwIDIuMiAyMnoiLz4KPC9zdmc+Cg==");
     --cmiADDUSER: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzcz0iaWNvbl9hZmQ1OTMiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTE5IDE0YTEgMSAwIDAgMSAxIDF2M2gzYTEgMSAwIDAgMSAwIDJoLTN2M2ExIDEgMCAwIDEtMiAwdi0zaC0zYTEgMSAwIDEgMSAwLTJoM3YtM2ExIDEgMCAwIDEgMS0xIi8+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTE2LjgzIDEyLjkzYy4yNi0uMjcuMjYtLjc1LS4wOC0uOTJBOS41IDkuNSAwIDAgMCAxMi40NyAxMWgtLjk0QTkuNTMgOS41MyAwIDAgMCAyIDIwLjUzYzAgLjgxLjY2IDEuNDcgMS40NyAxLjQ3aC4yMmMuMjQgMCAuNDQtLjE3LjUtLjQuMjktMS4xMi44NC0yLjE3IDEuMzItMi45MS4xNC0uMjEuNDMtLjEuNC4xNWwtLjI2IDIuNjFjLS4wMi4zLjIuNTUuNS41NWg3LjY0Yy4xMiAwIC4xNy0uMzEuMDYtLjM2QzEyLjgyIDIxLjE0IDEyIDIwLjIyIDEyIDE5YTMgMyAwIDAgMSAzLTNoLjVhLjUuNSAwIDAgMCAuNS0uNVYxNWMwLS44LjMxLTEuNTMuODMtMi4wN00xMiAxMGE0IDQgMCAxIDAgMC04IDQgNCAwIDAgMCAwIDgiLz48L3N2Zz4=");
     --cmiBLOCKUSER: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPHBhdGggZmlsbD0iY3VycmVudENvbG9yIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMyAxMmExMSAxMSAwIDEgMS0yMiAwIDExIDExIDAgMCAxIDIyIDBtLTIgMGE5IDkgMCAwIDEtMTQuNjIgNy4wM0wxOS4wMyA2LjM4QTguOTYgOC45NiAwIDAgMSAyMSAxMk00Ljk3IDE3LjYyIDE3LjYyIDQuOTdBOSA5IDAgMCAwIDQuOTcgMTcuNjIiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPgo8L3N2Zz4K");
@@ -90,12 +93,12 @@
     --cmiPEOPLE: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzcz0iaWNvbl9hZmQ1OTMiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTE0LjUgOGEzIDMgMCAxIDAtMi43LTQuM2MtLjIuNC4wNi44Ni40NCAxLjEyYTUgNSAwIDAgMSAyLjE0IDMuMDhjLjAxLjA2LjA2LjEuMTIuMW0zLjk0IDkuMjdjLjE1LjQzLjU0LjczIDEgLjczaDEuMDZjLjgzIDAgMS41LS42NyAxLjUtMS41YTcuNSA3LjUgMCAwIDAtNi41LTcuNDNjLS41NS0uMDgtLjk5LjM4LTEuMS45Mi0uMDYuMy0uMTUuNi0uMjYuODctLjIzLjU4LS4wNSAxLjMuNDcgMS42M2E5LjUzIDkuNTMgMCAwIDEgMy44MyA0Ljc4TTEyLjUgOWEzIDMgMCAxIDEtNiAwIDMgMyAwIDAgMSA2IDBNMiAyMC41YTcuNSA3LjUgMCAwIDEgMTUgMGMwIC44My0uNjcgMS41LTEuNSAxLjVhLjIuMiAwIDAgMS0uMi0uMTZjLS4yLS45Ni0uNTYtMS44Ny0uODgtMi41NC0uMS0uMjMtLjQyLS4xNS0uNDIuMXYyLjFhLjUuNSAwIDAgMS0uNS41aC04YS41LjUgMCAwIDEtLjUtLjV2LTIuMWMwLS4yNS0uMzEtLjMzLS40Mi0uMS0uMzIuNjctLjY3IDEuNTgtLjg4IDIuNTRhLjIuMiAwIDAgMS0uMi4xNkExLjUgMS41IDAgMCAxIDIgMjAuNSIvPjwvc3ZnPg==");
 }
 
-.iconContainer_c1e9c4:not(:has(svg.caret_c1e9c4, div.checkboxOption__714a9, img:is([class*="emoji"]))) {
+.iconContainer_M3qk4j:not(:has(svg.caret_M3qk4j, div.checkboxOption__714a9, img:is([class*="emoji"]))) {
     /* remove default icons */
     display: none;
 }
 
-.submenu_c1e9c4:is([aria-activedescendant*="message-apps"], [aria-activedescendant*="user-context-apps"], [aria-activedescendant*="message-add-reaction"]) {
+.submenu_M3qk4j:is([aria-activedescendant*="message-apps"], [aria-activedescendant*="user-context-apps"], [aria-activedescendant*="message-add-reaction"]) {
 
     /* restore default icons */
     & .iconContainer_c1e9c4 {
@@ -103,8 +106,8 @@
     }
 }
 
-.item_c1e9c4:not(.submenu_c1e9c4 .item_c1e9c4),
-.item_c1e9c4:is([id|="guild-context-guild-settings"]) {
+.item_M3qk4j:not(.submenu_M3qk4j .item_M3qk4j),
+.item_M3qk4j:is([id|="guild-context-guild-settings"]) {
     /* default blank icons. excludes submenus by default.   */
     display: flex;
     gap: calc(var(--cmiSIZE) - var(--cmiSIZE)/var(--cmiGAPx));
@@ -125,7 +128,7 @@ div[id="user-settings-cog"],
 div[id="set-status-submenu"],
 div[id="hang-status-picker"],
 div[id="switch-accounts-submenu"] {
-    & .item_c1e9c4::before {
+    & .item_M3qk4j::before {
         /* remove unplanned & undone menus */
         display: none;
     }
@@ -140,7 +143,7 @@ div[id="switch-accounts-submenu"] {
 }
 
 
-.item_c1e9c4:has(.sliderContainer__65039) {
+.item_M3qk4j:has(.sliderContainer__65039) {
     /* sliders */
     flex-wrap: wrap;
     align-items: center;
@@ -173,306 +176,318 @@ div[id="audio-device-context-input-device-meter"] {
     }
 }
 
-.item_c1e9c4[id*="apps"]::before {
+.item_M3qk4j[id*="apps"]::before {
     mask-image: var(--cmiAPPS) !important;
 }
 
-.item_c1e9c4[id*="application"]::before {
+.item_M3qk4j[id*="application"]::before {
     mask-image: var(--cmiAPPS) !important;
 }
 
-.item_c1e9c4[id*="message"][id*="user"]::before {
+.item_M3qk4j[id*="message"][id*="user"]::before {
     mask-image: var(--cmiMESSAGE);
 }
 
-.item_c1e9c4[id*="mark"][id*="read"]::before {
+.item_M3qk4j[id*="mark"][id*="read"]::before {
     mask-image: var(--cmiREAD);
 }
 
-.item_c1e9c4[id*="mark"][id*="unread"]::before {
+.item_M3qk4j[id*="mark"][id*="unread"]::before {
     mask-image: var(--cmiUNREAD);
 }
 
-.item_c1e9c4[id*="call"]::before {
+.item_M3qk4j[id*="call"]::before {
     mask-image: var(--cmiCALL) !important;
 }
 
-.item_c1e9c4[id*="note"]::before {
+.item_M3qk4j[id*="note"]::before {
     mask-image: var(--cmiNOTE) !important;
 }
 
-.item_c1e9c4[id*="delete"]::before {
+.item_M3qk4j[id*="delete"]::before {
     mask-image: var(--cmiDELETE) !important;
 }
 
-.item_c1e9c4[id*="reply"]::before {
+.item_M3qk4j[id*="reply"]::before {
     mask-image: var(--cmiREPLY) !important;
 }
 
-.item_c1e9c4[id*="forward"]::before {
+.item_M3qk4j[id*="forward"]::before {
     mask-image: var(--cmiFORWARD) !important;
 }
 
-.item_c1e9c4[id*="guild"][id*="thread"]::before {
+.item_M3qk4j[id*="guild"][id*="thread"]::before {
     mask-image: var(--cmiTHREAD) !important;
 }
 
-.item_c1e9c4[id*="message"][id*="thread"]::before {
+.item_M3qk4j[id*="message"][id*="thread"]::before {
     mask-image: var(--cmiCREATETHREAD) !important;
 }
 
-.item_c1e9c4[id*="pin"]::before {
+.item_M3qk4j[id*="pin"]::before {
     mask-image: var(--cmiPIN) !important;
 }
 
-.item_c1e9c4[id*="reaction"]::before {
+.item_M3qk4j[id*="bookmark"]:has(path[d="M17 4H7a1 1 0 0 0-1 1v13.74l3.99-3.61a3 3 0 0 1 4.02 0l3.99 3.6V5a1 1 0 0 0-1-1ZM7 2a3 3 0 0 0-3 3v16a1 1 0 0 0 1.67.74l5.66-5.13a1 1 0 0 1 1.34 0l5.66 5.13a1 1 0 0 0 1.67-.75V5a3 3 0 0 0-3-3H7Z"])::before {
+    mask-image: var(--cmiBOOKMARK) !important;
+}
+
+.item_M3qk4j[id*="bookmark"]:has(path[d="M4 5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v16a1 1 0 0 1-1.67.74l-5.66-5.13a1 1 0 0 0-1.34 0l-5.66 5.13A1 1 0 0 1 4 20.99V5Z"])::before {
+    mask-image: var(--cmiBOOKMARKFILL) !important;
+}
+
+.item_M3qk4j[id*="reminder"]::before {
+    mask-image: var(--cmiREMINDER) !important;
+}
+
+.item_M3qk4j[id*="reaction"]::before {
     mask-image: var(--cmiREACTION) !important;
 }
 
-.item_c1e9c4[id*="profile"]::before {
+.item_M3qk4j[id*="profile"]::before {
     mask-image: var(--cmiPROFILE) !important;
 }
 
-.item_c1e9c4[id*="tts"]::before {
+.item_M3qk4j[id*="tts"]::before {
     mask-image: var(--cmiTTS) !important;
 }
 
-.item_c1e9c4[id*="nickname"]::before {
+.item_M3qk4j[id*="nickname"]::before {
     mask-image: var(--cmiEDITUSER) !important;
 }
 
-.item_c1e9c4[id*="close"]::before {
+.item_M3qk4j[id*="close"]::before {
     mask-image: var(--cmiCLOSE) !important;
 }
 
-.item_c1e9c4[id*="mention"]::before {
+.item_M3qk4j[id*="mention"]::before {
     mask-image: var(--cmiMENTION) !important;
 }
 
-.item_c1e9c4[id*="invite"]::before {
+.item_M3qk4j[id*="invite"]::before {
     mask-image: var(--cmiINVITE) !important;
 }
 
-.item_c1e9c4[id*="notification"]::before {
+.item_M3qk4j[id*="notification"]::before {
     mask-image: var(--cmiNOTIFICATION) !important;
 }
 
-.item_c1e9c4[id*="notification"][id*="delete"]::before {
+.item_M3qk4j[id*="notification"][id*="delete"]::before {
     mask-image: var(--cmiDELETE) !important;
 }
 
-.item_c1e9c4[id*="mute"]::before {
+.item_M3qk4j[id*="mute"]::before {
     mask-image: var(--cmiVOLUME) !important;
 }
 
-.item_c1e9c4[id*="privacy"]::before {
+.item_M3qk4j[id*="privacy"]::before {
     mask-image: var(--cmiPRIVACY) !important;
 }
 
-.item_c1e9c4[id*="volume"]::before {
+.item_M3qk4j[id*="volume"]::before {
     mask-image: var(--cmiVOLUME) !important;
 }
 
-.item_c1e9c4[id*="user"][id*="mute"]::before {
+.item_M3qk4j[id*="user"][id*="mute"]::before {
     mask-image: var(--cmiMIC) !important;
 }
 
-.item_c1e9c4[id*="user"][id*="mute"][id*="channel"]::before {
+.item_M3qk4j[id*="user"][id*="mute"][id*="channel"]::before {
     mask-image: var(--cmiNOTIFICATION) !important;
 }
 
-.item_c1e9c4[id*="soundboard"][id*="mute"]::before {
+.item_M3qk4j[id*="soundboard"][id*="mute"]::before {
     mask-image: var(--cmiSOUNDBOARD) !important;
 }
 
-.item_c1e9c4[id*="hide"]::before {
+.item_M3qk4j[id*="hide"]::before {
     mask-image: var(--cmiHIDE) !important;
 }
 
-.item_c1e9c4[id*="user"][id*="deafen"]::before {
+.item_M3qk4j[id*="user"][id*="deafen"]::before {
     mask-image: var(--cmiHEADPHONES) !important;
 }
 
-.item_c1e9c4[id*="video"]::before {
+.item_M3qk4j[id*="video"]::before {
     mask-image: var(--cmiVIDEO) !important;
 }
 
-.item_c1e9c4[id*="create"][id*="category"]::before {
+.item_M3qk4j[id*="create"][id*="category"]::before {
     mask-image: var(--cmiADDFOLDER) !important;
 }
-.item_c1e9c4[id*="category"]::before {
+.item_M3qk4j[id*="category"]::before {
     mask-image: var(--cmiFOLDER) !important;
 }
 
-.item_c1e9c4[id*="opt-into"]::before {
+.item_M3qk4j[id*="opt-into"]::before {
     mask-image: var(--cmiADD) !important;
 }
 
-.item_c1e9c4[id*="create"]::before {
+.item_M3qk4j[id*="create"]::before {
     mask-image: var(--cmiADD) !important;
 }
 
-.item_c1e9c4[id*="create"][id*="event"]::before {
+.item_M3qk4j[id*="create"][id*="event"]::before {
     mask-image: var(--cmiADDEVENT) !important;
 }
 
-.item_c1e9c4[id*="categories"]::before {
+.item_M3qk4j[id*="categories"]::before {
     mask-image: var(--cmiFOLDERS) !important;
 }
 
-.item_c1e9c4[id*="favorite"]::before {
+.item_M3qk4j[id*="favorite"]::before {
     mask-image: var(--cmiFAVORITE) !important;
 }
 
-.item_c1e9c4[id*="add"][id*="friend"]::before {
+.item_M3qk4j[id*="add"][id*="friend"]::before {
     mask-image: var(--cmiADDUSER) !important;
 }
 
-.item_c1e9c4[id*="add"][id*="friend"][id*="nickname"]::before {
+.item_M3qk4j[id*="add"][id*="friend"][id*="nickname"]::before {
     mask-image: var(--cmiEDIT) !important;
 }
 
-.item_c1e9c4[id*="remove"][id*="friend"]::before {
+.item_M3qk4j[id*="remove"][id*="friend"]::before {
     mask-image: var(--cmiREMOVEUSER) !important;
 }
 
-.item_c1e9c4[id*="ignore"][id*="user"]::before {
+.item_M3qk4j[id*="ignore"][id*="user"]::before {
     mask-image: var(--cmiIGNOREUSER) !important;
 }
 
-.item_c1e9c4[id*="block"][id*="user"]::before {
+.item_M3qk4j[id*="block"][id*="user"]::before {
     mask-image: var(--cmiBLOCKUSER) !important;
 }
 
-.item_c1e9c4[id*="role"]::before {
+.item_M3qk4j[id*="role"]::before {
     mask-image: var(--cmiFLAG) !important;
 }
 
-.item_c1e9c4[id*="spotify"]::before {
+.item_M3qk4j[id*="spotify"]::before {
     mask-image: var(--cmiSPOTIFY) !important;
 }
 
-.item_c1e9c4[id*="spotify"][id*="sync"]::before {
+.item_M3qk4j[id*="spotify"][id*="sync"]::before {
     mask-image: var(--cmiHEADPHONES) !important;
 }
 
-.item_c1e9c4[id*="paste"]::before {
+.item_M3qk4j[id*="paste"]::before {
     mask-image: var(--cmiPASTE) !important;
 }
 
-.item_c1e9c4[id*="edit"]::before {
+.item_M3qk4j[id*="edit"]::before {
     mask-image: var(--cmiEDIT) !important;
 }
 
-.item_c1e9c4[id*="archive"]::before {
+.item_M3qk4j[id*="archive"]::before {
     mask-image: var(--cmiCLOSE) !important;
 }
 
-.item_c1e9c4[id*="lock"]::before {
+.item_M3qk4j[id*="lock"]::before {
     mask-image: var(--cmiLOCK) !important;
 }
 
-.item_c1e9c4[id*="leave"]::before {
+.item_M3qk4j[id*="leave"]::before {
     mask-image: var(--cmiLEAVE) !important;
 }
 
-.item_c1e9c4[id*="clone"]::before {
+.item_M3qk4j[id*="clone"]::before {
     mask-image: var(--cmiDUPLICATE) !important;
 }
 
-.item_c1e9c4[id*="settings"]::before {
+.item_M3qk4j[id*="settings"]::before {
     mask-image: var(--cmiSETTINGS) !important;
 }
 
-.item_c1e9c4[id*="spell"]::before {
+.item_M3qk4j[id*="spell"]::before {
     mask-image: var(--cmiKEYBOARD) !important;
 }
 
-.item_c1e9c4[id*="guild"][id*="premium"]::before {
+.item_M3qk4j[id*="guild"][id*="premium"]::before {
     mask-image: var(--cmiBOOST) !important;
 }
 
-.item_c1e9c4[id*="mod-view"]::before {
+.item_M3qk4j[id*="mod-view"]::before {
     mask-image: var(--cmiMODVIEW) !important;
 }
 
-.item_c1e9c4[id*="disconnect"]::before {
+.item_M3qk4j[id*="disconnect"]::before {
     mask-image: var(--cmiENDCALL) !important;
 }
 
-.item_c1e9c4[id*="timeout"]::before {
+.item_M3qk4j[id*="timeout"]::before {
     mask-image: var(--cmiTIMEOUT) !important;
 }
 
-.item_c1e9c4[id*="remove"]::before {
+.item_M3qk4j[id*="remove"]::before {
     mask-image: var(--cmiREMOVEUSER) !important;
 }
 
-.item_c1e9c4[id*="kick"]::before {
+.item_M3qk4j[id*="kick"]::before {
     mask-image: var(--cmiREMOVEUSER) !important;
 }
 
-.item_c1e9c4[id*="ban"]::before {
+.item_M3qk4j[id*="ban"]::before {
     mask-image: var(--cmiBAN) !important;
 }
 
-.item_c1e9c4[id*="report"]::before {
+.item_M3qk4j[id*="report"]::before {
     mask-image: var(--cmiREPORT) !important;
 }
 
-.item_c1e9c4[id*="automod"][id*="add"][id*="selection"]::before {
+.item_M3qk4j[id*="automod"][id*="add"][id*="selection"]::before {
     mask-image: var(--cmiFILTER) !important;
 }
 
-.item_c1e9c4[id*="copy"]::before {
+.item_M3qk4j[id*="copy"]::before {
     mask-image: var(--cmiCOPY) !important;
 }
 
-.item_c1e9c4[id*="copy"][id*="link"]::before {
+.item_M3qk4j[id*="copy"][id*="link"]::before {
     mask-image: var(--cmiLINK) !important;
 }
 
-.item_c1e9c4[id*="copy"][id*="devmode"]::before {
+.item_M3qk4j[id*="copy"][id*="devmode"]::before {
     mask-image: var(--cmiID) !important;
 }
 
-.item_c1e9c4[id*="voice"][id*="move"]::before {
+.item_M3qk4j[id*="voice"][id*="move"]::before {
     mask-image: var(--cmiCOMPASS) !important;
 }
 
-.item_c1e9c4[id*="submit"]::before {
+.item_M3qk4j[id*="submit"]::before {
     mask-image: var(--cmiSEND) !important;
 }
 
-.item_c1e9c4[id*="open"]::before {
+.item_M3qk4j[id*="open"]::before {
     mask-image: var(--cmiOPEN) !important;
 }
 
-.item_c1e9c4[id*="avatar"]::before {
+.item_M3qk4j[id*="avatar"]::before {
     mask-image: var(--cmiIMAGE) !important;
 }
 
-.item_c1e9c4[id*="icon"]::before {
+.item_M3qk4j[id*="icon"]::before {
     mask-image: var(--cmiIMAGE) !important;
 }
 
-.item_c1e9c4[id*="banner"]::before {
+.item_M3qk4j[id*="banner"]::before {
     mask-image: var(--cmiIMAGE) !important;
 }
 
-.item_c1e9c4[id*="zoom"]::before {
+.item_M3qk4j[id*="zoom"]::before {
     mask-image: var(--cmiZOOM) !important;
 }
 
-.item_c1e9c4[id*="search"]::before {
+.item_M3qk4j[id*="search"]::before {
     mask-image: var(--cmiSEARCH) !important;
 }
 
-.item_c1e9c4[id*="status"]::before {
+.item_M3qk4j[id*="status"]::before {
     mask-image: var(--cmiEDIT) !important;
 }
 
-.item_c1e9c4[id*="deafen"]::before {
+.item_M3qk4j[id*="deafen"]::before {
     mask-image: var(--cmiHEADPHONES) !important;
 }
 
@@ -480,192 +495,192 @@ div[id="audio-device-context-input-device-meter"] {
     mask-image: var(--cmiACTIVITY) !important;
 }
 
-.item_c1e9c4[id*="input"][id*="device"]::before {
+.item_M3qk4j[id*="input"][id*="device"]::before {
     mask-image: var(--cmiVOLUME) !important;
 }
 
-.item_c1e9c4[id*="input"][id*="profile"]::before {
+.item_M3qk4j[id*="input"][id*="profile"]::before {
     mask-image: var(--cmiPROFILE) !important;
 }
 
-.item_c1e9c4[id*="input"][id*="devices"]::before {
+.item_M3qk4j[id*="input"][id*="devices"]::before {
     mask-image: var(--cmiMIC) !important;
 }
 
-.item_c1e9c4[id*="output"][id*="device"]::before {
+.item_M3qk4j[id*="output"][id*="device"]::before {
     mask-image: var(--cmiVOLUME) !important;
 }
 
-.item_c1e9c4[id*="output"][id*="devices"]::before {
+.item_M3qk4j[id*="output"][id*="devices"]::before {
     mask-image: var(--cmiHEADPHONES) !important;
 }
 
-.item_c1e9c4[id*="invite"][id*="friends"]::before {
+.item_M3qk4j[id*="invite"][id*="friends"]::before {
     mask-image: var(--cmiINVITE) !important;
 }
 
-.item_c1e9c4[id*="video"][id*="hide"]::before {
+.item_M3qk4j[id*="video"][id*="hide"]::before {
     mask-image: var(--cmiVIDEO) !important;
 }
 
-.item_c1e9c4[id*="call"][id*="chat"]::before {
+.item_M3qk4j[id*="call"][id*="chat"]::before {
     mask-image: var(--cmiCHAT) !important;
 }
 
-.item_c1e9c4[id*="open"][id*="chat"]::before {
+.item_M3qk4j[id*="open"][id*="chat"]::before {
     mask-image: var(--cmiCHAT) !important;
 }
 
-.item_c1e9c4[id*="hide"][id*="names"]::before {
+.item_M3qk4j[id*="hide"][id*="names"]::before {
     mask-image: var(--cmiNAME);
 }
 
-.item_c1e9c4[id*="vc"][id*="notifications"]::before {
+.item_M3qk4j[id*="vc"][id*="notifications"]::before {
     mask-image: var(--cmiLOG) !important;
 }
 
-.item_c1e9c4[id*="vc"][id*="themes"]::before {
+.item_M3qk4j[id*="vc"][id*="themes"]::before {
     mask-image: var(--cmiTHEMES);
 }
 
-.item_c1e9c4[id*="vc"][id*="plugins"]::before {
+.item_M3qk4j[id*="vc"][id*="plugins"]::before {
     mask-image: var(--cmiPLUGINS);
 }
 
-.item_c1e9c4[id*="vc"][id*="BadgeAPI"]::before {
+.item_M3qk4j[id*="vc"][id*="BadgeAPI"]::before {
     mask-image: var(--cmiREFRESH);
 }
 
-.item_c1e9c4[id*="help"]::before {
+.item_M3qk4j[id*="help"]::before {
     mask-image: var(--cmiHELP) !important;
 }
 
 /* Devtools */
-.item_c1e9c4[id*="devtools"][id*="Experiments"]::before {
+.item_M3qk4j[id*="devtools"][id*="Experiments"]::before {
     mask-image: var(--cmiEXPERIMENTS);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Dismissible Content"]::before {
+.item_M3qk4j[id*="devtools"][id*="Dismissible Content"]::before {
     mask-image: var(--cmiCLOSE);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Events"]::before {
+.item_M3qk4j[id*="devtools"][id*="Events"]::before {
     mask-image: var(--cmiEVENT);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Premium"]::before {
+.item_M3qk4j[id*="devtools"][id*="Premium"]::before {
     mask-image: var(--cmiNITRO);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Quests"]::before {
+.item_M3qk4j[id*="devtools"][id*="Quests"]::before {
     mask-image: var(--cmiQUEST);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Billing"]::before {
+.item_M3qk4j[id*="devtools"][id*="Billing"]::before {
     mask-image: var(--cmiBILLING);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Users"]::before {
+.item_M3qk4j[id*="devtools"][id*="Users"]::before {
     mask-image: var(--cmiPROFILE);
 }
 
-.item_c1e9c4[id*="devtools"][id*="UI"]::before {
+.item_M3qk4j[id*="devtools"][id*="UI"]::before {
     mask-image: var(--cmiUI);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Games"]::before {
+.item_M3qk4j[id*="devtools"][id*="Games"]::before {
     mask-image: var(--cmiGAME);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Boosting"]::before {
+.item_M3qk4j[id*="devtools"][id*="Boosting"]::before {
     mask-image: var(--cmiBOOST);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Audio"]::before {
+.item_M3qk4j[id*="devtools"][id*="Audio"]::before {
     mask-image: var(--cmiMIC);
 }
 
-.item_c1e9c4[id*="devtools"][id*="Development"]::before {
+.item_M3qk4j[id*="devtools"][id*="Development"]::before {
     mask-image: var(--cmiDEV);
 }
 
 /* guild settings */
-.item_c1e9c4[id*="guild-settings"][id*="PROFILE"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="PROFILE"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/profile.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="TAG"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="TAG"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/tag.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="ENGAGEMENT"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="ENGAGEMENT"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/chart.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="BOOST"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="BOOST"]::before {
     mask-image: var(--cmiBOOST) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="EMOJI"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="EMOJI"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/emoji.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="STICKERS"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="STICKERS"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/sticker.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="SOUNDBOARD"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="SOUNDBOARD"]::before {
     mask-image: var(--cmiSOUNDBOARD) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="MEMBERS"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="MEMBERS"]::before {
     mask-image: var(--cmiPEOPLE) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="ROLES"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="ROLES"]::before {
     mask-image: var(--cmiREPORT) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="INVITES"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="INVITES"]::before {
     mask-image: var(--cmiINVITE) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="ACCESS"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="ACCESS"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/access.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="INTEGRATION"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="INTEGRATION"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/connections.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="APP_DIRECTORY"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="APP_DIRECTORY"]::before {
     mask-image: var(--cmiAPPS) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="MODERATION"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="MODERATION"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/shield.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="AUDIT_LOG"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="AUDIT_LOG"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/notebook.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="BANS"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="BANS"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/hammer.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="AUTOMOD"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="AUTOMOD"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/broom.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="COMMUNITY"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="COMMUNITY"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/community.svg") !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="GUILD_PREMIUM"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="GUILD_PREMIUM"]::before {
     mask-image: var(--cmiBOOST) !important;
 }
 
-.item_c1e9c4[id*="guild-settings"][id*="GUILD_TEMPLATES"]::before {
+.item_M3qk4j[id*="guild-settings"][id*="GUILD_TEMPLATES"]::before {
     mask-image: url("https://raw.githubusercontent.com/924e50c0/SettingsIcons/refs/heads/main/svg/wireframe.svg") !important;
 }
