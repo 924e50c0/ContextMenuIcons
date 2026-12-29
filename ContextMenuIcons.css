@@ -143,7 +143,7 @@ div[id="switch-accounts-submenu"] {
 }
 
 
-.item_M3qk4j:has(.sliderContainer__65039) {
+.item_M3qk4j:has(.sliderContainer_6wXI3L) {
     /* sliders */
     flex-wrap: wrap;
     align-items: center;
@@ -158,7 +158,7 @@ div[id="switch-accounts-submenu"] {
         margin-left: calc(var(--cmiSIZE) - var(--cmiSIZE)/var(--cmiGAPx));
     }
 
-    .sliderContainer__65039 {
+    .sliderContainer_6wXI3L {
         width: 100%;
     }
 }
